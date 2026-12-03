@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03T03:19:49.217751+00:00",
+  "license": "CC BY-SA 4.0 (Wikipedia & Wikimedia Commons Contributors)",
+  "subjects": [
+    {
+      "id": "math",
+      "name": "Mathematics",
+      "level": "Secondary / O-Level",
+      "lessonCount": 26,
+      "diagramCount": 9,
+      "bundleSizeBytes": 179870
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry",
+      "level": "Secondary / O-Level",
+      "lessonCount": 24,
+      "diagramCount": 4,
+      "bundleSizeBytes": 108914
+    },
+    {
+      "id": "phys",
+      "name": "Physics",
+      "level": "Secondary / O-Level",
+      "lessonCount": 24,
+      "diagramCount": 19,
+      "bundleSizeBytes": 248467
+    },
+    {
+      "id": "eng",
+      "name": "English",
+      "level": "Secondary / O-Level",
+      "lessonCount": 22,
+      "diagramCount": 6,
+      "bundleSizeBytes": 157540
+    },
+    {
+      "id": "ol-accounting",
+      "name": "Accounting",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 6,
+      "bundleSizeBytes": 187080
+    },
+    {
+      "id": "ol-biology",
+      "name": "Biology",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 13,
+      "bundleSizeBytes": 242655
+    },
+    {
+      "id": "ol-commerce",
+      "name": "Commerce",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 12,
+      "bundleSizeBytes": 208630
+    },
+    {
+      "id": "ol-economics",
+      "name": "Economics",
+      "level": "O-Level",
+      "lessonCount": 26,
+      "diagramCount": 12,
+      "bundleSizeBytes": 268316
+    },
+    {
+      "id": "ol-lit-eng",
+      "name": "Literature in English",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 10,
+      "bundleSizeBytes": 188438
+    },
+    {
+      "id": "ol-food-nut",
+      "name": "Food and Nutrition",
+      "level": "O-Level",
+      "lessonCount": 26,
+      "diagramCount": 11,
+      "bundleSizeBytes": 222960
+    },
+    {
+      "id": "ol-french",
+      "name": "French",
+      "level": "O-Level",
+      "lessonCount": 30,
+      "diagramCount": 20,
+      "bundleSizeBytes": 208267
+    },
+    {
+      "id": "ol-sbe-french",
+      "name": "Special Bilingual Education French",
+      "level": "O-Level",
+      "lessonCount": 24,
+      "diagramCount": 14,
+      "bundleSizeBytes": 263123
+    },
+    {
+      "id": "ol-geography",
+      "name": "Geography",
+      "level": "O-Level",
+      "lessonCount": 29,
+      "diagramCount": 25,
+      "bundleSizeBytes": 250991
+    },
+    {
+      "id": "ol-geology",
+      "name": "Geology",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 23,
+      "bundleSizeBytes": 254490
+    },
+    {
+      "id": "ol-history",
+      "name": "History",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 17,
+      "bundleSizeBytes": 277421
+    },
+    {
+      "id": "ol-citizenship",
+      "name": "Citizenship Education",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 14,
+      "bundleSizeBytes": 213662
+    },
+    {
+      "id": "ol-human-bio",
+      "name": "Human Biology",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 14,
+      "bundleSizeBytes": 209108
+    },
+    {
+      "id": "ol-add-math",
+      "name": "Additional Mathematics",
+      "level": "O-Level",
+      "lessonCount": 27,
+      "diagramCount": 2,
+      "bundleSizeBytes": 142587
+    },
+    {
+      "id": "ol-rel-studies",
+      "name": "Religious Studies",
+      "level": "O-Level",
+      "lessonCount": 24,
+      "diagramCount": 16,
+      "bundleSizeBytes": 255418
+    },
+    {
+      "id": "ol-logic",
+      "name": "Logic",
+      "level": "O-Level",
+      "lessonCount": 25,
+      "diagramCount": 7,
+      "bundleSizeBytes": 232897
+    },
+    {
+      "id": "ol-cs",
+      "name": "Computer Science",
+      "level": "O-Level",
+      "lessonCount": 28,
+      "diagramCount": 8,
+      "bundleSizeBytes": 285806
+    },
+    {
+      "id": "al-accounting",
+      "name": "Accounting (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 30,
+      "diagramCount": 5,
+      "bundleSizeBytes": 260711
+    },
+    {
+      "id": "al-biology",
+      "name": "Biology (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 34,
+      "diagramCount": 26,
+      "bundleSizeBytes": 305318
+    },
+    {
+      "id": "al-chemistry",
+      "name": "Chemistry (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 35,
+      "diagramCount": 24,
+      "bundleSizeBytes": 337637
+    },
+    {
+      "id": "al-economics",
+      "name": "Economics (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 35,
+      "diagramCount": 16,
+      "bundleSizeBytes": 351349
+    },
+    {
+      "id": "al-english",
+      "name": "English Language (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 28,
+      "diagramCount": 5,
+      "bundleSizeBytes": 159815
+    },
+    {
+      "id": "al-lit-eng",
+      "name": "Literature in English (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 30,
+      "diagramCount": 0,
+      "bundleSizeBytes": 20799
+    },
+    {
+      "id": "al-food-sci",
+      "name": "Food Science and Nutrition (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 30,
+      "diagramCount": 0,
+      "bundleSizeBytes": 21993
+    },
+    {
+      "id": "al-french",
+      "name": "French (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 25,
+      "diagramCount": 2,
+      "bundleSizeBytes": 42889
+    },
+    {
+      "id": "al-sbe-french",
+      "name": "Special Bilingual Education French (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 24,
+      "diagramCount": 0,
+      "bundleSizeBytes": 18613
+    },
+    {
+      "id": "al-geography",
+      "name": "Geography (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 32,
+      "diagramCount": 11,
+      "bundleSizeBytes": 135539
+    },
+    {
+      "id": "al-geology",
+      "name": "Geology (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 30,
+      "diagramCount": 3,
+      "bundleSizeBytes": 38909
+    },
+    {
+      "id": "al-history",
+      "name": "History (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 31,
+      "diagramCount": 21,
+      "bundleSizeBytes": 370882
+    },
+    {
+      "id": "al-pure-mech",
+      "name": "Pure Mathematics with Mechanics",
+      "level": "A-Level",
+      "lessonCount": 32,
+      "diagramCount": 18,
+      "bundleSizeBytes": 322858
+    },
+    {
+      "id": "al-pure-stat",
+      "name": "Pure Mathematics with Statistics",
+      "level": "A-Level",
+      "lessonCount": 32,
+      "diagramCount": 23,
+      "bundleSizeBytes": 362438
+    },
+    {
+      "id": "al-further-math",
+      "name": "Further Mathematics",
+      "level": "A-Level",
+      "lessonCount": 28,
+      "diagramCount": 9,
+      "bundleSizeBytes": 245262
+    },
+    {
+      "id": "al-physics",
+      "name": "Physics (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 36,
+      "diagramCount": 26,
+      "bundleSizeBytes": 361389
+    },
+    {
+      "id": "al-rel-studies",
+      "name": "Religious Studies (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 26,
+      "diagramCount": 13,
+      "bundleSizeBytes": 220660
+    },
+    {
+      "id": "al-philosophy",
+      "name": "Philosophy",
+      "level": "A-Level",
+      "lessonCount": 28,
+      "diagramCount": 8,
+      "bundleSizeBytes": 225766
+    },
+    {
+      "id": "al-cs",
+      "name": "Computer Science (A-Level)",
+      "level": "A-Level",
+      "lessonCount": 32,
+      "diagramCount": 0,
+      "bundleSizeBytes": 22055
+    },
+    {
+      "id": "al-ict",
+      "name": "Information and Communication Technology",
+      "level": "A-Level",
+      "lessonCount": 30,
+      "diagramCount": 0,
+      "bundleSizeBytes": 22022
+    },
+    {
+      "id": "uni-calc",
+      "name": "University Calculus & Linear Algebra",
+      "level": "University",
+      "lessonCount": 24,
+      "diagramCount": 0,
+      "bundleSizeBytes": 20481
+    },
+    {
+      "id": "uni-dsa",
+      "name": "Data Structures & Algorithms",
+      "level": "University",
+      "lessonCount": 24,
+      "diagramCount": 0,
+      "bundleSizeBytes": 19518
+    },
+    {
+      "id": "uni-org-chem",
+      "name": "University Organic Chemistry",
+      "level": "University",
+      "lessonCount": 24,
+      "diagramCount": 0,
+      "bundleSizeBytes": 20477
+    }
+  ]
+}
